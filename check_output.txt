@@ -3,20 +3,21 @@ data_manifest: 8 files, 11953295 gz bytes / 36784452 raw bytes
 solve.cpp md5: 09cf10e29988011193c770e57b33f8a9
 solve_fixed.cpp sha256: 4acc9c386da312da3aa7c02324c03504040efe5c2616f355c3dd0a98579fb36e
 archive: 512/512 complete, failed=0, 16896 snapshots, nonfinite=0
-archive_invariants: max_gauss=3.471141e-18 max_divB=2.109175e-17 max_etot_resid=1.820000e-10 max_rand_resid=1.000000e-10 max_dP=3.345884e-05 max_eb0_err=4.888078e-11
+archive_invariants: max_gauss=3.471141e-18 max_divB=2.109175e-17 max_etot_resid=1.820000e-10 max_rand_resid=1.000000e-10 max_dP=3.345884e-05 max_eb0_err=4.888080e-11
 t0_spectrum_sum: [3.305364, 3.306720] vs analytic 3.306043
 overlap_Ly64: a_mid=0.159922 Bx_mid/B0=0.916557 n_mid=1.799612 beta_tot_mid=0.202270 sigma_eff/B02=0.466810
 overlap_Ly128: a_mid=0.007553 Bx_mid/B0=0.996216 n_mid=1.037767 beta_tot_mid=0.017687 sigma_eff/B02=0.956329
-case=0 B0=0.15 nx=128 dEt16/32=2.0036 dEt32/|dEb|=36.05% fe_raw32=0.470 fe_sub32=0.258 kap=40.2->53.5 T2/Tsh=1.1249 e_f32/16=0.703 plat=0.250dec
-case=1 B0=0.22 nx=128 dEt16/32=2.0037 dEt32/|dEb|=8.14% fe_raw32=0.340 fe_sub32=0.283 kap=43.6->69.0 T2/Tsh=1.1227 e_f32/16=0.619 plat=0.250dec
-case=2 B0=0.30 nx=128 dEt16/32=2.0359 dEt32/|dEb|=2.41% fe_raw32=0.293 fe_sub32=0.275 kap=44.6->74.8 T2/Tsh=1.1135 e_f32/16=0.481 plat=0.250dec
-case=3 B0=0.40 nx=128 dEt16/32=2.0436 dEt32/|dEb|=0.88% fe_raw32=0.265 fe_sub32=0.258 kap=48.4->103.2 T2/Tsh=1.1042 e_f32/16=0.519 plat=0.250dec
-case=4 B0=0.15 nx=256 dEt16/32=1.9839 dEt32/|dEb|=26.85% fe_raw32=0.426 fe_sub32=0.264 kap=38.9->48.2 T2/Tsh=1.2705 e_f32/16=0.559 plat=0.250dec
-case=5 B0=0.22 nx=256 dEt16/32=2.0329 dEt32/|dEb|=6.49% fe_raw32=0.311 fe_sub32=0.265 kap=42.6->76.7 T2/Tsh=1.2701 e_f32/16=0.538 plat=0.250dec
-case=6 B0=0.30 nx=256 dEt16/32=2.0294 dEt32/|dEb|=2.08% fe_raw32=0.268 fe_sub32=0.252 kap=43.6->99.2 T2/Tsh=1.2678 e_f32/16=0.345 plat=0.250dec
-case=7 B0=0.40 nx=256 dEt16/32=2.0219 dEt32/|dEb|=0.82% fe_raw32=0.242 fe_sub32=0.236 kap=47.2->194.4 T2/Tsh=1.2637 e_f32/16=0.457 plat=0.250dec
+case=0 B0=0.15 nx=128 dEt16/32=2.0036 dEt32/|dEb|=36.05% fe_raw32=0.470 fe_sub32=0.258 kap=52.2->78.9 T2/Tsh=1.0862 e_f32/16=0.703 plat=0.250dec
+case=1 B0=0.22 nx=128 dEt16/32=2.0037 dEt32/|dEb|=8.14% fe_raw32=0.340 fe_sub32=0.283 kap=58.2->120.1 T2/Tsh=1.0841 e_f32/16=0.619 plat=0.250dec
+case=2 B0=0.30 nx=128 dEt16/32=2.0359 dEt32/|dEb|=2.41% fe_raw32=0.293 fe_sub32=0.275 kap=60.0->140.0 T2/Tsh=1.0813 e_f32/16=0.481 plat=0.250dec
+case=3 B0=0.40 nx=128 dEt16/32=2.0436 dEt32/|dEb|=0.88% fe_raw32=0.265 fe_sub32=0.258 kap=67.3->298.7 T2/Tsh=1.0757 e_f32/16=0.519 plat=0.250dec
+case=4 B0=0.15 nx=256 dEt16/32=1.9839 dEt32/|dEb|=26.85% fe_raw32=0.426 fe_sub32=0.264 kap=49.8->67.7 T2/Tsh=1.2386 e_f32/16=0.559 plat=0.250dec
+case=5 B0=0.22 nx=256 dEt16/32=2.0329 dEt32/|dEb|=6.49% fe_raw32=0.311 fe_sub32=0.265 kap=56.1->146.8 T2/Tsh=1.2402 e_f32/16=0.538 plat=0.250dec
+case=6 B0=0.30 nx=256 dEt16/32=2.0294 dEt32/|dEb|=2.08% fe_raw32=0.268 fe_sub32=0.252 kap=58.0->268.1 T2/Tsh=1.2426 e_f32/16=0.345 plat=0.250dec
+case=7 B0=0.40 nx=256 dEt16/32=2.0219 dEt32/|dEb|=0.82% fe_raw32=0.242 fe_sub32=0.236 kap=64.6->inf T2/Tsh=1.2451 e_f32/16=0.457 plat=0.250dec
+binavg_quadrature_max_rel_err: 6.312e-15
 controls: 104/104 complete, failed=0, max_work_err=1.042410e-20, max_gauss=3.576224e-18, max_divB=1.265606e-16, max_epar_pre_bias=6.271000e-08
-unified_criterion: positive_ctrl=1.750dec arch_L_enh_max=0.250dec arch_L_raw_max=0.375dec ctrl_L_enh_max(full/ds/oup)=0.375/0.375/0.625dec (0/88 >=1.0dec)
+unified_criterion: positive_ctrl=1.750dec arch_L_enh_max=0.250dec arch_L_avail=[0.750,0.875]dec(0/16_testable) arch_L_raw_max=0.375dec ctrl_L_enh_max(full/ds/oup)=0.375/0.375/0.625dec ctrl_L_avail<1(full/ds/oup)=86/58/4of88 range=[0.500,1.125]/[0.125,1.125]/[0.625,2.625]dec
 crossing_times: pm1_B0<=0.40=60/68<1tA max_rel=9.45%; full_e1pm1j1_B0<=0.40=58/66<1tA; Lx51.2_Ly12.8=0.580tA
 challenge_4549_numeric: raw_j_over_n_span=12.665 v_corrected_span=1.317
-tamper_tests: 20/20 rejected
+tamper_tests: 26/26 rejected

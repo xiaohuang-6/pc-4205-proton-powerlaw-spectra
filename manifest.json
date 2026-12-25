@@ -1,15 +1,15 @@
 {
   "schema": "pc-repo-manifest-v1",
   "problem_id": "PC-004205",
-  "file_count": 15,
+  "file_count": 16,
   "files": {
     "README.md": {
-      "bytes": 6658,
-      "sha256": "0599ebf0530f991952dd5795548150e9962c2fa540c168ee3ef0cd277e3461cf"
+      "bytes": 7849,
+      "sha256": "bd41b4c490d9e72d48a005a71ad571325fff3f68c6c21f00469e1883a92243c6"
     },
     "check_output.txt": {
-      "bytes": 2402,
-      "sha256": "7a62254df9a68da04986d74073897ff91252e50f16cce4187031dbcbac8680ba"
+      "bytes": 2565,
+      "sha256": "470dc6dc605e2b0dce9351e0810ff1c87a673e3723787516c75eaf63853d3b9d"
     },
     "data/controls.json.gz": {
       "bytes": 2636597,
@@ -43,21 +43,25 @@
       "bytes": 10000,
       "sha256": "00bdd88933e0873b4ac4aef8c274bd19475a9569956adfb29a361c03e6f7c666"
     },
+    "fit_spectra.py": {
+      "bytes": 37307,
+      "sha256": "ea2c7565621c737fb89b113ac6fee02ce03b694bf956f566f8b38f00aa94663b"
+    },
     "log.md": {
-      "bytes": 4538,
-      "sha256": "3fe32429329b0ef23dbd93a641d09e9e8c7c2f0aa07e70e8766f243f44733d6b"
+      "bytes": 6345,
+      "sha256": "6176b085f1a6c87644f7488890948e30757393efd7b484073ca69d72c5b0c628"
     },
     "proof.md": {
-      "bytes": 42660,
-      "sha256": "78fd275c786f74c475c252da057635378a5851ad7dc554a2d8d136fba7f1f413"
+      "bytes": 53019,
+      "sha256": "ec822b25e9700f631b80e7f43cbcd94d4ce27998321cc077ecbe2dbf8075aa87"
     },
     "summary.json": {
-      "bytes": 805986,
-      "sha256": "a7fd15b8bba07d486e64d61424207888aaff48e75644d2df54362491727503fe"
+      "bytes": 1101895,
+      "sha256": "2b11d160bcccb5c84c6ce3241290bfc0bd1391fc2b9ad2ced87cbff6ac45a66e"
     },
     "verify.py": {
-      "bytes": 39373,
-      "sha256": "7ed7470137f61025a4ff7bddd7344e8b3469adfeb38d8e413092b5f1112c6510"
+      "bytes": 60910,
+      "sha256": "f5b4171db8c88e6febebd56c95caa9c773759238e37aec33d2776a98c15606fe"
     },
     "verify.sh": {
       "bytes": 83,
